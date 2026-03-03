@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+err.txt
+error.txt
+test_ocr.py
+test_ocr_out.json
